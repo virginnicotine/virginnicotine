@@ -56,7 +56,7 @@
 Проект существует с **22 апреля 2024 года** и объединяет сценарий, разработку и художественное оформление.
 
 ♡ **status:** in development
-♡ **link:** coming soon...
+♡ **link:** https://t.me/myfaultisyoursalvation
 
 ---
 
@@ -71,7 +71,7 @@
 > *investigate · collect · analyze* ♡
 
 ♡ **status:** in development
-♡ **link:** coming soon...
+♡ **link:** https://github.com/virginnicotine/ectostats
 
 ---
 
