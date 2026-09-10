@@ -30,7 +30,9 @@
   ♡ SQL                       
   ♡ HTML / CSS                
   ♡ Git & GitHub              
- ♡ Database Design           
+ ♡ Database Design
+ ♡ java script
+♡ uml         
 ```
 
 ---
