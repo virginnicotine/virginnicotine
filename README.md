@@ -1,16 +1,121 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**virginnicotine/virginnicotine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ♡₊˚・₊✧ 𝗁𝖾𝗅𝗅𝗈 !! 𝗂𝗆 𝖺 𝗏𝗂𝗋𝗀𝗂𝗇𝗇𝗂𝖼𝗈𝗍𝗂𝗇𝖾 𝖺𝗄𝖺 𝖺𝗎𝗋𝖺𝗆𝖺𝗅𝖺𝗒𝗒𝖺 𝖺𝗄𝖺 𝖽𝖺𝗌𝗁𝖺 ✧₊・˚₊♡
 
-Here are some ideas to get you started:
+୨୧ ˚₊‧ student · developer · creator ‧₊˚ ୨୧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა welcome to my little corner of github ♡*
+
+</div>
+
+---
+
+## ୨୧・₊˚ about me
+
+♡ I'm a student learning programming and creating my own projects.
+
+♡ I enjoy combining **code, creativity and storytelling**.
+
+♡ I'm interested in databases, software development and game projects.
+
+♡ Sometimes I make serious projects.
+♡ Sometimes I make games.
+
+```text
+
+   learning                 
+                             
+  ♡ Python                    
+  ♡ C++                       
+  ♡ SQL                       
+  ♡ HTML / CSS                
+  ♡ Git & GitHub              
+ ♡ Database Design           
+```
+
+---
+
+## ・languages
+
+♡ 🇬🇧 **English** — C1
+♡ 🇩🇪 **German** — A2
+♡ 🇷🇺 **Russian** — native
+
+> *learning languages, writing code & creating little worlds ♡*
+
+---
+
+## ₊˚⊹♡ my little projects ♡⊹˚₊
+
+### ・My Fault Is Your Salvation
+
+> *«моя вина — твоё спасение»*
+
+Моя авторская визуальная новелла, созданная в команде.
+
+Проект существует с **22 апреля 2024 года** и объединяет сценарий, разработку и художественное оформление.
+
+♡ **status:** in development
+♡ **link:** coming soon...
+
+---
+
+### ・Ecto Stats
+
+Мой текущий проект по разработке информационной системы.
+
+**Ecto Stats** — статистический портал для паранормальных исследований, вдохновлённый тематикой Phasmophobia и концепцией игровых статистических платформ.
+
+В проекте я занимаюсь проектированием предметной области и базы данных.
+
+> *investigate · collect · analyze* ♡
+
+♡ **status:** in development
+♡ **link:** coming soon...
+
+---
+
+### ・Physics Mini-Game
+
+Небольшая образовательная мини-игра по физике, созданная в рамках школьного проекта.
+
+♡ **type:** educational game
+♡ **link:** coming soon...
+
+---
+
+### ・Geography Mini-Game
+
+Учебная мини-игра по географии, созданная в рамках школьного проекта.
+
+♡ **type:** educational game
+♡ **link:** coming soon...
+
+## ・tiny goals
+
+୨୧ learn more about databases
+୨୧ make better and cleaner code
+୨୧ finish Ecto Stats
+୨୧ create more games
+୨୧ keep working on my visual novel
+୨୧ turn silly ideas into real projects ♡
+
+---
+
+<div align="center">
+
+### ₊˚⊹♡₊˚⊹
+
+```text
+        ∧,,,∧
+      (  ̳• · • ̳)
+      /    づ♡
+
+   thanks for stopping by!
+```
+
+**♡ stay curious · keep creating · have fun ♡**
+
+୨୧ ───────────────────────── ୨୧
+
+</div>
