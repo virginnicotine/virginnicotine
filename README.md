@@ -12,7 +12,7 @@
 
 ## ୨୧・₊˚ about me
 
-♡ I'm a student learning programming and creating my own projects.
+♡ I'm a student IT TOP college learning programming and creating my own projects.
 
 ♡ I enjoy combining **code, creativity and storytelling**.
 
