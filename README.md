@@ -1,106 +1,88 @@
 <div align="center">
 
-# ♡₊˚・₊✧ 𝗁𝖾𝗅𝗅𝗈 !! 𝗂𝗆 𝖺 𝗏𝗂𝗋𝗀𝗂𝗇𝗇𝗂𝖼𝗈𝗍𝗂𝗇𝖾 𝖺𝗄𝖺 𝖺𝗎𝗋𝖺𝗆𝖺𝗅𝖺𝗒𝗒𝖺 𝖺𝗄𝖺 𝖽𝖺𝗌𝗁𝖺 ✧₊・˚₊♡
+# ♡₊˚・₊✧ hello, i'm virginnicotine ✧₊・˚₊♡
 
 ୨୧ ˚₊‧ student · developer · creator ‧₊˚ ୨୧
 
-*૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა welcome to my little corner of github ♡*
+*welcome to my corner of GitHub ♡*
 
 </div>
 
 ---
 
-## ୨୧・₊˚ about me
+## ୨୧・₊˚ about
 
-♡ I'm a student IT TOP college learning programming and creating my own projects.
+- IT student focused on software development and programming.
+- Interested in combining **technology, creativity and storytelling**.
+- Exploring databases, software engineering and game development.
+- Building projects, learning new tools and turning ideas into working products.
 
-♡ I enjoy combining **code, creativity and storytelling**.
-
-♡ I'm interested in databases, software development and game projects.
-
-♡ Sometimes I make serious projects.
-♡ Sometimes I make games.
+## ・technologies & tools
 
 ```text
-
-   learning                 
-                             
-  ♡ Python                    
-  ♡ C++                       
-  ♡ SQL                       
-  ♡ HTML / CSS                
-  ♡ Git & GitHub              
- ♡ Database Design
- ♡ java script
-♡ uml         
+  Python
+  C / C++
+  SQL
+  HTML / CSS
+  JavaScript
+  Git & GitHub
+  Database Design
+  UML
 ```
-
----
 
 ## ・languages
 
-♡ 🇬🇧 **English** — C1
-♡ 🇩🇪 **German** — A2
-♡ 🇷🇺 **Russian** — native
-
-> *learning languages, writing code & creating little worlds ♡*
+- 🇬🇧 **English** — C1
+- 🇩🇪 **German** — A2
+- 🇷🇺 **Russian** — native
 
 ---
 
-## ₊˚⊹♡ my little projects ♡⊹˚₊
+## ₊˚⊹♡ projects ♡⊹˚₊
 
 ### ・My Fault Is Your Salvation
 
 > *«моя вина — твоё спасение»*
 
-Моя авторская визуальная новелла, созданная в команде.
+An original visual novel developed as a team project. The project brings together narrative design, programming and visual direction.
 
-Проект существует с **22 апреля 2024 года** и объединяет сценарий, разработку и художественное оформление.
-
-♡ **status:** in development
-♡ **link:** https://t.me/myfaultisyoursalvation
-
----
+- **Status:** in development
+- **Since:** April 22, 2024
+- **Link:** https://t.me/myfaultisyoursalvation
 
 ### ・Ecto Stats
 
-Мой текущий проект по разработке информационной системы.
+An information and statistics platform for paranormal investigations, inspired by Phasmophobia and game-statistics services.
 
-**Ecto Stats** — статистический портал для паранормальных исследований, вдохновлённый тематикой Phasmophobia и концепцией игровых статистических платформ.
+The project focuses on domain modeling, database design and building an organized system for investigation data.
 
-В проекте я занимаюсь проектированием предметной области и базы данных.
-
-> *investigate · collect · analyze* ♡
-
-♡ **status:** in development
-♡ **link:** https://github.com/virginnicotine/ectostats
-
----
+- **Status:** in development
+- **Link:** https://github.com/virginnicotine/ectostats
 
 ### ・Physics Mini-Game
 
-Небольшая образовательная мини-игра по физике, созданная в рамках школьного проекта.
+A small educational game focused on physics concepts, originally created as an academic project.
 
-♡ **type:** educational game
-♡ **link:** coming soon...
-
----
+- **Type:** educational game
+- **Link:** coming soon
 
 ### ・Geography Mini-Game
 
-Учебная мини-игра по географии, созданная в рамках школьного проекта.
+A learning-oriented mini-game built around geography topics.
 
-♡ **type:** educational game
-♡ **link:** coming soon...
+- **Type:** educational game
+- **Link:** coming soon
 
-## ・tiny goals
+---
 
-୨୧ learn more about databases
-୨୧ make better and cleaner code
-୨୧ finish Ecto Stats
-୨୧ create more games
-୨୧ keep working on my visual novel
-୨୧ turn silly ideas into real projects ♡
+## ・current goals
+
+- Improve database design and SQL skills
+- Write cleaner, more maintainable code
+- Continue developing Ecto Stats
+- Create more interactive projects and games
+- Keep developing the visual novel
+- Turn ideas into finished projects
 
 ---
 
